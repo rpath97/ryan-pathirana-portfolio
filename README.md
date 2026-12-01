@@ -27,10 +27,11 @@ Secure job-application management platform built with React, Vite, Tailwind CSS,
 
 Repository: https://github.com/rpath97/job-tracker
 
-### PES Footscray — Portfolio Demo
-Browser-adapted demo of healthcare software work involving JavaScript, HTML/CSS, APIs, and Philips JAPIT/WIXP integrations.
+### Bedside Entertainment System — Portfolio Demo
+A clean browser-based portfolio demonstration featuring responsive navigation, simulated media/device interactions, Canvas animation and Web Audio.
 
-Repository: https://github.com/rpath97/PesFootscray2
+Repository: https://github.com/rpath97/bedside-entertainment-demo  
+Live demo: https://bedside-entertainment-demo.onrender.com
 
 ### Personal Finance Visualizer
 Full-stack personal finance application with authentication, PostgreSQL persistence, monthly expense tracking, and annual summaries.
