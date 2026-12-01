@@ -33,10 +33,6 @@ A clean browser-based portfolio demonstration featuring responsive navigation, s
 Repository: https://github.com/rpath97/bedside-entertainment-demo  
 Live demo: https://bedside-entertainment-demo.onrender.com
 
-### Personal Finance Visualizer
-Full-stack personal finance application with authentication, PostgreSQL persistence, monthly expense tracking, and annual summaries.
-
-Repository: https://github.com/rpath97/expense-tracker-visualizer
 
 ## Portfolio technology
 
